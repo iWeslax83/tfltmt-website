@@ -41,8 +41,8 @@ export const projects: Project[] = [
       { label: "Uçuş Süresi", value: "15-20 dakika" },
       { label: "Maksimum Hız", value: "16.5 m/s" },
       { label: "Yük Kapasitesi", value: "515g" },
-      { label: "Maksimum Menzil", value: "12 km"}
-      { label: "Uçuş Kontrolcüsü", value: "Pixhawk 6C" },      
+      { label: "Maksimum Menzil", value: "12 km" },
+      { label: "Uçuş Kontrolcüsü", value: "Pixhawk 6C" },
     ],
     features: [
       "Otonom görev yürütme",
